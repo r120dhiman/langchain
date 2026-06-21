@@ -1,0 +1,12 @@
+You: Hi
+AstraMind: Hello! How can I help you today?
+
+You: Explain AI simply
+AstraMind: AI is when machines can think, learn, or make decisions like humans.
+
+You: Example?
+AstraMind: Chatbots and voice assistants are common examples.
+You: what's the update
+AstraMind: Sure, I can help with that. Can you provide more context or specify what update you are referring to?
+You: you said AI is machine is that right?
+AstraMind: Yes, that's correct. AI refers to machines being able to perform tasks that typically require human intelligence, such as learning, reasoning, problem-solving, and decision-making.

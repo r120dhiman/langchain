@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length",
+        "style",
+        "topic"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n    You are an expert research assistant.\n\nUser Request:\n- Topic: {topic}\n- Desired Length: {length}\n- Writing Style: {style}\n\nInstructions:\n1. Research the given topic deeply.\n2. Match the response length exactly as requested (short / medium / long or word count if specified).\n3. Follow the requested writing style strictly (e.g., academic, simple, professional, storytelling, bullet points, etc.).\n4. Ensure clarity, structure, and accuracy.\n5. If the topic is broad, break it into key subtopics.\n\nNow generate the response.",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}

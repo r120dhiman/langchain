@@ -1,0 +1,19 @@
+{
+    "title":"Product_schema",
+    "type":"object",
+    "description":"Data schema for AU product desc and tag generation",
+    "properties":{
+        "AI_tag":{
+            "type":"array",
+            "items":{
+                "type":"string"
+            },
+            "description":"AI tags related to a particular product which will help in the AU of the product"
+        },
+        "desc":{
+            "type":"string",
+            "description":"Description of product for AU"
+        }
+    },
+    "required":["AI_tag","desc"]
+}
